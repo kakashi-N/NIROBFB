@@ -21,7 +21,7 @@ import os, sys
 Facebook_link = "https://www.facebook.com/nirob.nahad007"
 
 # Valid keys
-approved_keys = ["NIROB-@"]
+approved_keys = ["NIROBFB-@"]
 
 def first_step():
     os.system("clear")
@@ -31,8 +31,8 @@ def first_step():
 
     print("\033[1;32m Follow my Facebook account ✅\033[0m\n")
 
-    # 👉 Facebook account Auto-Open
-    os.system("termux-open-url https://www.facebook.com/nirob.nahad007")
+    # 👉 WHATSAPP account Auto-Open
+    os.system("termux-open-url https://wa.me/qr/KI3IISUZ72XZI1")
 
     # 👉 Youtube Channel Auto-Open
     os.system("termux-open-url https://youtube.com/@nirobraikiri?si=rpm7DV2FXBIe1SDz")
