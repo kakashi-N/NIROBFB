@@ -17,11 +17,11 @@ from datetime import datetime
 
 import os, sys
 
-# WhatsApp Group Link
-channel_link = "https://chat.whatsapp.com/IT61AmjEjny5N6p2WBVzP7?mode=ems_copy_t"
+# personal Facebook account 
+Facebook_link = "https://www.facebook.com/nirob.nahad007"
 
 # Valid keys
-approved_keys = ["EMONBDZONE"]
+approved_keys = ["NIROB-@"]
 
 def first_step():
     os.system("clear")
@@ -29,26 +29,26 @@ def first_step():
     print("     🔐 Script Locked 🔐")
     print("────────────────────────────────────\n")
 
-    print("\033[1;32m JOIN OUR WHATSAPP GROUPS ✅\033[0m\n")
+    print("\033[1;32m Follow my Facebook account ✅\033[0m\n")
 
-    # 👉 WhatsApp Group Auto-Open
-    os.system("termux-open-url https://chat.whatsapp.com/IT61AmjEjny5N6p2WBVzP7?mode=ems_copy_t")
+    # 👉 Facebook account Auto-Open
+    os.system("termux-open-url https://www.facebook.com/nirob.nahad007")
 
     # 👉 Youtube Channel Auto-Open
-    os.system("termux-open-url https://youtube.com/@sktechit0?si=KFtp37kI0IVqck0w")
+    os.system("termux-open-url https://youtube.com/@nirobraikiri?si=rpm7DV2FXBIe1SDz")
 
-    print("\033[1;32m KEY APKO GROUP PIN SA MILY GI ✅ \033[0m\n")
-    print("[!] Pehle WhatsApp groups par join karo.")
+    print("\033[1;32m KEY nawar jonno whatsapp Sms deo ✅ \033[0m\n")
+    print("[!] YouTube channel subscribe koro age.")
 
     # Yeh direct WhatsApp groups open karega
 
-    input("\n[↩] Jab join kar lo tab Enter dabao...")
+    input("\n[↩] key peye gele enter koro ...")
 def check_key():
     user_key = input("\n[?] Enter your key: ")
     if user_key in approved_keys:
         print("\n[✓] Key approved! Script is running...\n")
     else:
-        print("\n[×] Invalid key! Dobara Channel par jao.")
+        print("\n[×] Invalid key! .")
         sys.exit()
 
 # Pehle channel open hoga
@@ -78,14 +78,14 @@ requests.urllib3.disable_warnings()
 
 # Initial setup and promotion
 os.system('clear')
-print(' \x1b[38;5;46m EMONBDZONE SERVER LOADING....')
+print(' \x1b[38;5;46m NIROB SERVER LOADING....')
 
 
 os.system('pip uninstall requests chardet urllib3 idna certifi -y;pip install chardet urllib3 idna certifi requests')
 os.system('pip install httpx pip install beautifulsoup4')
 print('loading Modules ...\n')
 os.system('clear')
-os.system("xdg-open 'https://chat.whatsapp.com/IT61AmjEjny5N6p2WBVzP7?mode=ems_copy_t'")
+os.system("xdg-open 'https://youtube.com/@nirobraikiri?si=rpm7DV2FXBIe1SDz'")
 
 # --- Anti-tampering and Security Checks ---
 # The script checks if the source code of the 'requests' library has been modified
@@ -206,16 +206,16 @@ def ____banner____():
     print("""\033[1;32m
         
                   (\  (\
- („• ֊ •„)   Assalamualaikum. . . 💌
+ („• ֊ •„) Assalamualaikum. . . 💌
  ━O━O━━━━━━━━━━━━━━━━━━━━━━━
 [Name]'s Intro! 🐇 💨 
-┊🌺 Name : EMON
-┊🌼 Age : 23
+┊🌺 Name : NIROB HOSSAIN 
+┊🌼 Age : 20
 ┊🌻 Pronouns/Gender : Male
-┊🥕 Hobbies : HACKING
-      Made By Bangladesh 
+┊🥕 Hobbies : spamming, hacking, coding 
+┊🏠 Home : Bangladesh, munshiganj 
 ============================
-                TOOL BY EMONBDZONE 
+                TOOL BY NIROB
 \033[0m""")
 
 
