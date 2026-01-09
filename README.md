@@ -1,4 +1,4 @@
-git clone https://github.com/kakashiNN/NIROB-CLONE.git
+git clone https://github.com/kakashi-N/NIROBFB.git
 
 cd NIROBFB
 
