@@ -1,3 +1,3 @@
-git clone https://github.com/emon0121/EMONBDZONE.git
-cd EMONBDZONE 
-python bdemon.py
+git clone https://github.com/kakashiNN/NIROB-CLONE.git
+cd NIROB
+python nirob.py
